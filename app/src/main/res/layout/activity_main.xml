@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/calendar"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    tools:layout_editor_absoluteX="-1dp"
+    tools:layout_editor_absoluteY="46dp">
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="409dp"
+        android:layout_height="811dp"
+        android:layout_marginBottom="1dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <Button
+            android:id="@+id/updatebtn"
+            android:layout_width="172dp"
+            android:layout_height="82dp"
+            android:backgroundTint="@color/design_default_color_secondary_variant"
+            android:text="Update" />
+
+        <Button
+            android:id="@+id/emergencybtn"
+            android:layout_width="match_parent"
+            android:layout_height="148dp"
+            android:backgroundTint="?android:attr/colorActivatedHighlight"
+            android:text="EMERGNCY" />
+
+        <Button
+            android:id="@+id/calenderbtn"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:backgroundTint="@color/design_default_color_secondary_variant"
+            android:text="Calender" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="176dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/calldailbtn"
+                android:layout_width="48dp"
+                android:layout_height="154dp"
+                android:layout_weight="1"
+                android:backgroundTint="#1E88E5"
+                android:text="call" />
+
+            <Button
+                android:id="@+id/calldaillistbtn"
+                android:layout_width="58dp"
+                android:layout_height="150dp"
+                android:layout_weight="1"
+                android:backgroundTint="#1E88E5"
+                android:text="CALL /DIAL CONTACT LIST" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/callStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Waiting for call..."
+            android:textAlignment="center"
+            android:textSize="34sp" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="182dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/callansbtn"
+                android:layout_width="wrap_content"
+                android:layout_height="168dp"
+                android:layout_weight="1"
+                android:backgroundTint="#64DD17"
+                android:text="Answer call" />
+
+            <Button
+                android:id="@+id/callrejectbtn"
+                android:layout_width="wrap_content"
+                android:layout_height="170dp"
+                android:layout_weight="1"
+                android:backgroundTint="#DD2C00"
+                android:text="Decline call"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/exitbtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#00BFA5"
+            android:text="Exit" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
